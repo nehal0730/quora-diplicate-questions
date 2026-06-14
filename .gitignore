@@ -1,0 +1,30 @@
+# Virtual env
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Models
+*.pkl
+
+*.csv
+
+# Environment vars
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
